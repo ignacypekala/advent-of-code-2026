@@ -1,3 +1,4 @@
-/day*/*.in
+/day*/**/*.in
 /day*/part1
 /day*/part2
+**/vgcore*
