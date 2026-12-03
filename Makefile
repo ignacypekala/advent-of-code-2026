@@ -1,5 +1,5 @@
 CPPC=g++
-CPPFLAGS=--std=c++23
+CPPFLAGS=--std=c++23 -g
 
 day%/part1: day%/part1.cpp
 	$(CPPC) $(CPPFLAGS) $< -o $@
