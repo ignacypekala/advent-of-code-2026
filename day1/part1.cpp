@@ -20,7 +20,7 @@ int main() {
     for (auto it = ids.begin(); it != ids.end(); ++it) {
         int id = *it;
         if (id != contender) {
-            if (contender_count > top1_count) {
+            if (contender_count > top1_count || it + 1 == ids.end()) {
                 top3 = top2;
                 top3_count = top2_count;
                 top2 = top1;
@@ -36,6 +36,10 @@ int main() {
                 top3 = contender;
                 top3_count = contender_count;
             }
-        }
+            contender = id;
+            contender_count = 0;
+        } 
+        ++contender_count;
     }
+    std::cout << top1 * top2 * top3 << "\n";
 }
