@@ -1,0 +1,19 @@
+CompileFlags:
+  Add:
+    - "-Wall"
+    - "-Wextra"
+    - "-O2"
+    - "-std=c++23"
+
+    - "-fsanitize=address,undefined"
+    - "-D_GLIBCXX_DEBUG"
+    - "-g"
+
+  Compiler: g++
+
+Diagnostics:
+  Suppress: []
+
+  ClangTidy:
+    Add: []
+    Remove: []
